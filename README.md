@@ -1,3 +1,9 @@
+# CapRover one-click apps
+
+[Write a template](#repo-for-caprover-one-click-apps) · [Test locally](#test-your-one-click-apps) · [Publish a repository](#build-your-own-one-click-app-repository) · [Local checks](#security-scanning)
+
+This fork holds one-click templates for deploying apps through CapRover. Review the example before converting a Compose service. Identify required inputs, persistent directories and the public port, then test with disposable data before sharing a template.
+
 ## Repo for CapRover One Click Apps
 
 ### How to create a one-click app (as of v1.8.0):
@@ -66,7 +72,6 @@ Aside the the Docker Compose template, services have a special subsection specif
 
 ---------
 
-
 ## Test your One Click Apps
 After creating your One-Click app yaml file, you need to test it before creating a Pull Request. Here is how you test it:
 - Login to your CapRover dashboard
@@ -125,4 +130,4 @@ In order to add a third party repository:
 
 ## Security scanning
 
-Run scripts/security-scan-local.sh for local Semgrep Community Edition and applicable Trivy scans. Manually dispatched GitHub Actions workflows run these scans only on private ephemeral JIT runners; CodeQL is allowed. See docs/security-scanning.md for offline setup and updates. Run scripts/install-security-hooks.sh once to enable the staged Semgrep pre-commit hook.
+Run scripts/security-scan-local.sh for local Semgrep Community Edition and applicable Trivy scans. Manually dispatched GitHub Actions workflows run these scans only on private ephemeral JIT runners; CodeQL is allowed. See [the scanning guide](docs/security-scanning.md) for offline setup and updates. Run scripts/install-security-hooks.sh once to enable the staged Semgrep pre-commit hook.
