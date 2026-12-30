@@ -29,6 +29,7 @@ concurrency:
 jobs:
   deploy:
     if: github.event_name == 'workflow_dispatch' && inputs.action == 'deploy' && inputs.runner_pool == 'public' && github.ref == 'refs/heads/master'
+    timeout-minutes: 60
     runs-on: ubuntu-24.04
 
     environment:
